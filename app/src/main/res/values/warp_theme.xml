@@ -1,0 +1,45 @@
+<resources>
+    <color name="liquid_bg">#07090E</color>
+    <color name="liquid_glass_card">#B80E1524</color>
+    <color name="liquid_glass_nav">#D90B101D</color>
+    <color name="liquid_cyan">#38BDF8</color>
+    <color name="liquid_mint">#00F5D4</color>
+    <color name="liquid_indigo">#6366F1</color>
+    <color name="liquid_text_primary">#F1F5F9</color>
+    <color name="liquid_text_secondary">#94A3B8</color>
+
+    <style name="Theme.WarpMihomo.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorOnPrimary">#042038</item>
+        <item name="colorPrimaryContainer">#1638BDF8</item>
+        <item name="colorOnPrimaryContainer">#E0F2FE</item>
+        <item name="colorSecondary">#00F5D4</item>
+        <item name="colorOnSecondary">#002A24</item>
+        <item name="colorSecondaryContainer">#2638BDF8</item>
+        <item name="colorOnSecondaryContainer">#E0F2FE</item>
+        <item name="colorSurface">#07090E</item>
+        <item name="colorSurfaceContainer">#0F1626</item>
+        <item name="colorSurfaceContainerHigh">#162036</item>
+        <item name="colorOnSurface">#F1F5F9</item>
+        <item name="colorOnSurfaceVariant">#94A3B8</item>
+        <item name="colorOutline">#3338BDF8</item>
+        <item name="android:windowBackground">#07090E</item>
+        <item name="android:statusBarColor">#07090E</item>
+        <item name="android:navigationBarColor">#07090E</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.WarpMihomo.GlassDialog</item>
+    </style>
+
+    <style name="ThemeOverlay.WarpMihomo.GlassDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">#0F172A</item>
+        <item name="colorOnSurface">#F1F5F9</item>
+        <item name="colorPrimary">#38BDF8</item>
+    </style>
+
+    <style name="Widget.WarpMihomo.GlassNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#2938BDF8</item>
+        <item name="android:width">60dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+
+    <color name="nav_item_color_selected">#38BDF8</color>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <style name="AppToolbar" parent="Widget.Material3.Toolbar" />
+    <style name="CustomAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog" />
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_liquid_obsidian">
+
+    <!-- Ambient blurred cyan & indigo liquid glow layer -->
+    <View
+        android:id="@+id/ambientGlowView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_ambient_glow" />
+
+    <!-- Content fragments fill full height (scroll views apply 96dp bottom padding) -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Floating Glass Capsule Navigation Bar -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/floatingNavCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="32dp"
+        app:cardElevation="14dp"
+        app:strokeWidth="0dp">
+
+        <FrameLayout
+            android:id="@+id/floatingNavGlassContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_glass_pill"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottomNav"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:background="@android:color/transparent"
+                app:elevation="0dp"
+                app:itemActiveIndicatorStyle="@style/Widget.WarpMihomo.GlassNavIndicator"
+                app:itemIconSize="22dp"
+                app:itemIconTint="@color/nav_glass_item_color"
+                app:itemTextColor="@color/nav_glass_item_color"
+                app:labelVisibilityMode="labeled"
+                app:menu="@menu/menu_warp_bottom_nav" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

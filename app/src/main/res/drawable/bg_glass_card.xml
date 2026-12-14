@@ -1,0 +1,27 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer specular gradient border (1dp gleaming rim) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="22dp" />
+            <gradient
+                android:angle="315"
+                android:centerColor="#1A38BDF8"
+                android:endColor="#246366F1"
+                android:startColor="#48FFFFFF" />
+        </shape>
+    </item>
+    <!-- Inner translucent smoked glass body -->
+    <item
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="21dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#B80C111D"
+                android:startColor="#CC131B2E" />
+        </shape>
+    </item>
+</layer-list>
