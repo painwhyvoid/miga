@@ -1,5 +1,10 @@
 # MIGA — Make Internet Great Again (`1.0-beta`)
 
+[![GitHub Release](https://img.shields.io/github/v/release/painwhyvoid/miga?include_prereleases&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK&color=00F5D4&style=for-the-badge)](https://github.com/painwhyvoid/miga/releases)
+
+> **[Скачать актуальный APK в разделе Releases](https://github.com/painwhyvoid/miga/releases)** • **[MIGA 1.0 beta (`v1.0-beta`)](https://github.com/painwhyvoid/miga/releases/tag/v1.0-beta)**  
+> Прямые ссылки: [arm64-v8a (большинство смартфонов)](https://github.com/painwhyvoid/miga/releases/download/v1.0-beta/miga-1.0-beta-arm64-v8a.apk) • [armeabi-v7a](https://github.com/painwhyvoid/miga/releases/download/v1.0-beta/miga-1.0-beta-armeabi-v7a.apk) • [x86_64](https://github.com/painwhyvoid/miga/releases/download/v1.0-beta/miga-1.0-beta-x86_64.apk) • [universal](https://github.com/painwhyvoid/miga/releases/download/v1.0-beta/miga-1.0-beta-universal.apk)
+
 Кастомный Android VPN-клиент (без root-прав, `com.miga.vpn`) на базе ядра **Mihomo (Clash.Meta)** с интерфейсом **Liquid Glass** (Material 3, тёмная тема), встроенным обходом DPI без VPN (**ByeByeDPI**), генератором **Cloudflare WARP** с обфускацией **AmneziaWG 3.1**, каскадированием **WARP → Proton VPN** и раздельным туннелированием для российских приложений.
 
 > **Версия:** `1.0-beta` (`versionCode = 211038`)  
